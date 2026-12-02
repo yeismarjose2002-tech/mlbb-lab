@@ -1,0 +1,1343 @@
+{
+  "data": {
+    "measuredAt": "2026-12-01T22:00:57.688Z",
+    "heroes": [
+      {
+        "slug": "sun",
+        "name": "Sun",
+        "tier": "S+",
+        "winRate": 54.11,
+        "banRate": 53.86,
+        "pickRate": 1.66,
+        "score": 67.58,
+        "lowSample": false
+      },
+      {
+        "slug": "hirara",
+        "name": "Hirara",
+        "tier": "S+",
+        "winRate": 50.04,
+        "banRate": 67.36,
+        "pickRate": 0.61,
+        "score": 66.88,
+        "lowSample": false
+      },
+      {
+        "slug": "obsidia",
+        "name": "Obsidia",
+        "tier": "S+",
+        "winRate": 52.75,
+        "banRate": 56.52,
+        "pickRate": 1.97,
+        "score": 66.88,
+        "lowSample": false
+      },
+      {
+        "slug": "belerick",
+        "name": "Belerick",
+        "tier": "S+",
+        "winRate": 51.91,
+        "banRate": 56.07,
+        "pickRate": 1.61,
+        "score": 65.93,
+        "lowSample": false
+      },
+      {
+        "slug": "estes",
+        "name": "Estes",
+        "tier": "S+",
+        "winRate": 52.76,
+        "banRate": 48.55,
+        "pickRate": 0.6,
+        "score": 64.9,
+        "lowSample": false
+      },
+      {
+        "slug": "gloo",
+        "name": "Gloo",
+        "tier": "S+",
+        "winRate": 51.55,
+        "banRate": 36.38,
+        "pickRate": 0.64,
+        "score": 60.65,
+        "lowSample": false
+      },
+      {
+        "slug": "eudora",
+        "name": "Eudora",
+        "tier": "S+",
+        "winRate": 50.28,
+        "banRate": 38.73,
+        "pickRate": 1.69,
+        "score": 59.96,
+        "lowSample": false
+      },
+      {
+        "slug": "nolan",
+        "name": "Nolan",
+        "tier": "S+",
+        "winRate": 50.24,
+        "banRate": 36.53,
+        "pickRate": 1.78,
+        "score": 59.37,
+        "lowSample": false
+      },
+      {
+        "slug": "carmilla",
+        "name": "Carmilla",
+        "tier": "S+",
+        "winRate": 52.8,
+        "banRate": 24.15,
+        "pickRate": 1.27,
+        "score": 58.84,
+        "lowSample": false
+      },
+      {
+        "slug": "saber",
+        "name": "Saber",
+        "tier": "S+",
+        "winRate": 51.58,
+        "banRate": 27.74,
+        "pickRate": 1.13,
+        "score": 58.52,
+        "lowSample": false
+      },
+      {
+        "slug": "floryn",
+        "name": "Floryn",
+        "tier": "S+",
+        "winRate": 53.86,
+        "banRate": 15.1,
+        "pickRate": 0.98,
+        "score": 57.64,
+        "lowSample": false
+      },
+      {
+        "slug": "minotaur",
+        "name": "Minotaur",
+        "tier": "S+",
+        "winRate": 54.07,
+        "banRate": 9.8,
+        "pickRate": 1,
+        "score": 56.52,
+        "lowSample": false
+      },
+      {
+        "slug": "rafaela",
+        "name": "Rafaela",
+        "tier": "S+",
+        "winRate": 53.85,
+        "banRate": 8.86,
+        "pickRate": 0.72,
+        "score": 56.07,
+        "lowSample": false
+      },
+      {
+        "slug": "masha",
+        "name": "Masha",
+        "tier": "S+",
+        "winRate": 58.59,
+        "banRate": 40.14,
+        "pickRate": 0.45,
+        "score": 68.63,
+        "lowSample": true
+      },
+      {
+        "slug": "marcel",
+        "name": "Marcel",
+        "tier": "S+",
+        "winRate": 56.93,
+        "banRate": 45.08,
+        "pickRate": 0.26,
+        "score": 68.2,
+        "lowSample": true
+      },
+      {
+        "slug": "argus",
+        "name": "Argus",
+        "tier": "S+",
+        "winRate": 57.27,
+        "banRate": 1.12,
+        "pickRate": 0.58,
+        "score": 57.55,
+        "lowSample": true
+      },
+      {
+        "slug": "hilda",
+        "name": "Hilda",
+        "tier": "S",
+        "winRate": 51.17,
+        "banRate": 15.82,
+        "pickRate": 0.59,
+        "score": 55.13,
+        "lowSample": false
+      },
+      {
+        "slug": "lukas",
+        "name": "Lukas",
+        "tier": "S",
+        "winRate": 50.69,
+        "banRate": 16.64,
+        "pickRate": 0.64,
+        "score": 54.85,
+        "lowSample": false
+      },
+      {
+        "slug": "kaja",
+        "name": "Kaja",
+        "tier": "S",
+        "winRate": 49.63,
+        "banRate": 19.13,
+        "pickRate": 0.62,
+        "score": 54.41,
+        "lowSample": false
+      },
+      {
+        "slug": "valir",
+        "name": "Valir",
+        "tier": "S",
+        "winRate": 53.65,
+        "banRate": 5.84,
+        "pickRate": 1.4,
+        "score": 55.11,
+        "lowSample": false
+      },
+      {
+        "slug": "aulus",
+        "name": "Aulus",
+        "tier": "S",
+        "winRate": 53.14,
+        "banRate": 8.02,
+        "pickRate": 0.47,
+        "score": 55.15,
+        "lowSample": false
+      },
+      {
+        "slug": "hanabi",
+        "name": "Hanabi",
+        "tier": "S",
+        "winRate": 53.01,
+        "banRate": 4.06,
+        "pickRate": 2.52,
+        "score": 54.03,
+        "lowSample": false
+      },
+      {
+        "slug": "freya",
+        "name": "Freya",
+        "tier": "S",
+        "winRate": 50.83,
+        "banRate": 11.39,
+        "pickRate": 1.16,
+        "score": 53.68,
+        "lowSample": false
+      },
+      {
+        "slug": "alice",
+        "name": "Alice",
+        "tier": "S",
+        "winRate": 49.95,
+        "banRate": 13.33,
+        "pickRate": 0.75,
+        "score": 53.28,
+        "lowSample": false
+      },
+      {
+        "slug": "bruno",
+        "name": "Bruno",
+        "tier": "S",
+        "winRate": 54.41,
+        "banRate": 0.52,
+        "pickRate": 0.75,
+        "score": 54.54,
+        "lowSample": false
+      },
+      {
+        "slug": "kalea",
+        "name": "Kalea",
+        "tier": "S",
+        "winRate": 51.53,
+        "banRate": 8.81,
+        "pickRate": 0.65,
+        "score": 53.73,
+        "lowSample": false
+      },
+      {
+        "slug": "angela",
+        "name": "Angela",
+        "tier": "S",
+        "winRate": 49.74,
+        "banRate": 13.86,
+        "pickRate": 1.74,
+        "score": 53.21,
+        "lowSample": false
+      },
+      {
+        "slug": "minsitthar",
+        "name": "Minsitthar",
+        "tier": "S",
+        "winRate": 52.65,
+        "banRate": 3.16,
+        "pickRate": 0.61,
+        "score": 53.44,
+        "lowSample": false
+      },
+      {
+        "slug": "aldous",
+        "name": "Aldous",
+        "tier": "S",
+        "winRate": 53.55,
+        "banRate": 0.77,
+        "pickRate": 0.57,
+        "score": 53.74,
+        "lowSample": false
+      },
+      {
+        "slug": "irithel",
+        "name": "Irithel",
+        "tier": "S",
+        "winRate": 53,
+        "banRate": 0.27,
+        "pickRate": 0.47,
+        "score": 53.07,
+        "lowSample": false
+      },
+      {
+        "slug": "khufra",
+        "name": "Khufra",
+        "tier": "S",
+        "winRate": 55.15,
+        "banRate": 2.98,
+        "pickRate": 0.41,
+        "score": 55.9,
+        "lowSample": true
+      },
+      {
+        "slug": "diggie",
+        "name": "Diggie",
+        "tier": "S",
+        "winRate": 54.78,
+        "banRate": 4.34,
+        "pickRate": 0.22,
+        "score": 55.87,
+        "lowSample": true
+      },
+      {
+        "slug": "lolita",
+        "name": "Lolita",
+        "tier": "S",
+        "winRate": 54.18,
+        "banRate": 0.21,
+        "pickRate": 0.08,
+        "score": 54.23,
+        "lowSample": true
+      },
+      {
+        "slug": "paquito",
+        "name": "Paquito",
+        "tier": "A",
+        "winRate": 49.88,
+        "banRate": 9.85,
+        "pickRate": 1.13,
+        "score": 52.34,
+        "lowSample": false
+      },
+      {
+        "slug": "xavier",
+        "name": "Xavier",
+        "tier": "A",
+        "winRate": 52.22,
+        "banRate": 1.42,
+        "pickRate": 1.53,
+        "score": 52.58,
+        "lowSample": false
+      },
+      {
+        "slug": "atlas",
+        "name": "Atlas",
+        "tier": "A",
+        "winRate": 50.35,
+        "banRate": 7.03,
+        "pickRate": 0.8,
+        "score": 52.11,
+        "lowSample": false
+      },
+      {
+        "slug": "silvanna",
+        "name": "Silvanna",
+        "tier": "A",
+        "winRate": 51.68,
+        "banRate": 2.42,
+        "pickRate": 1.08,
+        "score": 52.29,
+        "lowSample": false
+      },
+      {
+        "slug": "ling",
+        "name": "Ling",
+        "tier": "A",
+        "winRate": 52.43,
+        "banRate": 0.69,
+        "pickRate": 0.73,
+        "score": 52.6,
+        "lowSample": false
+      },
+      {
+        "slug": "lunox",
+        "name": "Lunox",
+        "tier": "A",
+        "winRate": 52.08,
+        "banRate": 1.77,
+        "pickRate": 0.64,
+        "score": 52.52,
+        "lowSample": false
+      },
+      {
+        "slug": "zetian",
+        "name": "Zetian",
+        "tier": "A",
+        "winRate": 50.76,
+        "banRate": 4.86,
+        "pickRate": 1.6,
+        "score": 51.98,
+        "lowSample": false
+      },
+      {
+        "slug": "barats",
+        "name": "Barats",
+        "tier": "A",
+        "winRate": 51.89,
+        "banRate": 2.16,
+        "pickRate": 0.54,
+        "score": 52.43,
+        "lowSample": false
+      },
+      {
+        "slug": "gord",
+        "name": "Gord",
+        "tier": "A",
+        "winRate": 52.29,
+        "banRate": 0.58,
+        "pickRate": 0.58,
+        "score": 52.44,
+        "lowSample": false
+      },
+      {
+        "slug": "zhask",
+        "name": "Zhask",
+        "tier": "A",
+        "winRate": 52.57,
+        "banRate": 0.44,
+        "pickRate": 0.35,
+        "score": 52.68,
+        "lowSample": false
+      },
+      {
+        "slug": "cyclops",
+        "name": "Cyclops",
+        "tier": "A",
+        "winRate": 51.71,
+        "banRate": 0.89,
+        "pickRate": 0.86,
+        "score": 51.93,
+        "lowSample": false
+      },
+      {
+        "slug": "fredrinn",
+        "name": "Fredrinn",
+        "tier": "A",
+        "winRate": 51.73,
+        "banRate": 1.71,
+        "pickRate": 0.45,
+        "score": 52.16,
+        "lowSample": false
+      },
+      {
+        "slug": "karina",
+        "name": "Karina",
+        "tier": "A",
+        "winRate": 49.2,
+        "banRate": 8.21,
+        "pickRate": 1.04,
+        "score": 51.25,
+        "lowSample": false
+      },
+      {
+        "slug": "kadita",
+        "name": "Kadita",
+        "tier": "A",
+        "winRate": 50.95,
+        "banRate": 2.65,
+        "pickRate": 0.75,
+        "score": 51.61,
+        "lowSample": false
+      },
+      {
+        "slug": "natalia",
+        "name": "Natalia",
+        "tier": "A",
+        "winRate": 51.3,
+        "banRate": 2.37,
+        "pickRate": 0.32,
+        "score": 51.89,
+        "lowSample": false
+      },
+      {
+        "slug": "guinevere",
+        "name": "Guinevere",
+        "tier": "A",
+        "winRate": 51.05,
+        "banRate": 1.74,
+        "pickRate": 0.9,
+        "score": 51.49,
+        "lowSample": false
+      },
+      {
+        "slug": "lesley",
+        "name": "Lesley",
+        "tier": "A",
+        "winRate": 48.37,
+        "banRate": 10.47,
+        "pickRate": 2.11,
+        "score": 50.99,
+        "lowSample": false
+      },
+      {
+        "slug": "benedetta",
+        "name": "Benedetta",
+        "tier": "A",
+        "winRate": 51.84,
+        "banRate": 0.43,
+        "pickRate": 0.42,
+        "score": 51.95,
+        "lowSample": false
+      },
+      {
+        "slug": "badang",
+        "name": "Badang",
+        "tier": "A",
+        "winRate": 50.05,
+        "banRate": 4.28,
+        "pickRate": 1.38,
+        "score": 51.12,
+        "lowSample": false
+      },
+      {
+        "slug": "bane",
+        "name": "Bane",
+        "tier": "A",
+        "winRate": 51.49,
+        "banRate": 0.29,
+        "pickRate": 0.51,
+        "score": 51.56,
+        "lowSample": false
+      },
+      {
+        "slug": "kagura",
+        "name": "Kagura",
+        "tier": "A",
+        "winRate": 50.82,
+        "banRate": 1.55,
+        "pickRate": 0.77,
+        "score": 51.21,
+        "lowSample": false
+      },
+      {
+        "slug": "hanzo",
+        "name": "Hanzo",
+        "tier": "A",
+        "winRate": 49.84,
+        "banRate": 4.23,
+        "pickRate": 0.36,
+        "score": 50.9,
+        "lowSample": false
+      },
+      {
+        "slug": "melissa",
+        "name": "Melissa",
+        "tier": "A",
+        "winRate": 51.13,
+        "banRate": 0.94,
+        "pickRate": 0.43,
+        "score": 51.37,
+        "lowSample": false
+      },
+      {
+        "slug": "sora",
+        "name": "Sora",
+        "tier": "A",
+        "winRate": 49.32,
+        "banRate": 4.95,
+        "pickRate": 0.67,
+        "score": 50.56,
+        "lowSample": false
+      },
+      {
+        "slug": "natan",
+        "name": "Natan",
+        "tier": "A",
+        "winRate": 51.13,
+        "banRate": 0.13,
+        "pickRate": 0.32,
+        "score": 51.16,
+        "lowSample": false
+      },
+      {
+        "slug": "johnson",
+        "name": "Johnson",
+        "tier": "A",
+        "winRate": 50.03,
+        "banRate": 2.06,
+        "pickRate": 0.75,
+        "score": 50.55,
+        "lowSample": false
+      },
+      {
+        "slug": "akai",
+        "name": "Akai",
+        "tier": "A",
+        "winRate": 50.46,
+        "banRate": 1.02,
+        "pickRate": 0.34,
+        "score": 50.72,
+        "lowSample": false
+      },
+      {
+        "slug": "terizla",
+        "name": "Terizla",
+        "tier": "A",
+        "winRate": 50.62,
+        "banRate": 0.18,
+        "pickRate": 0.33,
+        "score": 50.67,
+        "lowSample": false
+      },
+      {
+        "slug": "cecilion",
+        "name": "Cecilion",
+        "tier": "A",
+        "winRate": 50.46,
+        "banRate": 0.19,
+        "pickRate": 0.67,
+        "score": 50.51,
+        "lowSample": false
+      },
+      {
+        "slug": "edith",
+        "name": "Edith",
+        "tier": "A",
+        "winRate": 52.97,
+        "banRate": 0.1,
+        "pickRate": 0.26,
+        "score": 53,
+        "lowSample": true
+      },
+      {
+        "slug": "popol-and-kupa",
+        "name": "Popol and Kupa",
+        "tier": "A",
+        "winRate": 50.68,
+        "banRate": 0.43,
+        "pickRate": 0.28,
+        "score": 50.79,
+        "lowSample": true
+      },
+      {
+        "slug": "khaleed",
+        "name": "Khaleed",
+        "tier": "A",
+        "winRate": 50.68,
+        "banRate": 0.09,
+        "pickRate": 0.12,
+        "score": 50.7,
+        "lowSample": true
+      },
+      {
+        "slug": "yve",
+        "name": "Yve",
+        "tier": "A",
+        "winRate": 50.94,
+        "banRate": 0.04,
+        "pickRate": 0.06,
+        "score": 50.95,
+        "lowSample": true
+      },
+      {
+        "slug": "miya",
+        "name": "Miya",
+        "tier": "B",
+        "winRate": 49.5,
+        "banRate": 3.63,
+        "pickRate": 2.1,
+        "score": 50.41,
+        "lowSample": false
+      },
+      {
+        "slug": "brody",
+        "name": "Brody",
+        "tier": "B",
+        "winRate": 50.09,
+        "banRate": 1.21,
+        "pickRate": 0.8,
+        "score": 50.39,
+        "lowSample": false
+      },
+      {
+        "slug": "yin",
+        "name": "Yin",
+        "tier": "B",
+        "winRate": 49.87,
+        "banRate": 1.82,
+        "pickRate": 0.55,
+        "score": 50.33,
+        "lowSample": false
+      },
+      {
+        "slug": "x-borg",
+        "name": "X.Borg",
+        "tier": "B",
+        "winRate": 49.77,
+        "banRate": 2,
+        "pickRate": 0.56,
+        "score": 50.27,
+        "lowSample": false
+      },
+      {
+        "slug": "vale",
+        "name": "Vale",
+        "tier": "B",
+        "winRate": 50.35,
+        "banRate": 0.21,
+        "pickRate": 0.5,
+        "score": 50.4,
+        "lowSample": false
+      },
+      {
+        "slug": "beatrix",
+        "name": "Beatrix",
+        "tier": "B",
+        "winRate": 50.23,
+        "banRate": 0.44,
+        "pickRate": 0.66,
+        "score": 50.34,
+        "lowSample": false
+      },
+      {
+        "slug": "moskov",
+        "name": "Moskov",
+        "tier": "B",
+        "winRate": 50.22,
+        "banRate": 0.26,
+        "pickRate": 0.9,
+        "score": 50.29,
+        "lowSample": false
+      },
+      {
+        "slug": "ixia",
+        "name": "Ixia",
+        "tier": "B",
+        "winRate": 49.97,
+        "banRate": 0.98,
+        "pickRate": 0.86,
+        "score": 50.22,
+        "lowSample": false
+      },
+      {
+        "slug": "suyou",
+        "name": "Suyou",
+        "tier": "B",
+        "winRate": 49.42,
+        "banRate": 2.34,
+        "pickRate": 1.36,
+        "score": 50.01,
+        "lowSample": false
+      },
+      {
+        "slug": "dyrroth",
+        "name": "Dyrroth",
+        "tier": "B",
+        "winRate": 49.57,
+        "banRate": 1.72,
+        "pickRate": 1.65,
+        "score": 50,
+        "lowSample": false
+      },
+      {
+        "slug": "novaria",
+        "name": "Novaria",
+        "tier": "B",
+        "winRate": 48.83,
+        "banRate": 3.99,
+        "pickRate": 1.22,
+        "score": 49.83,
+        "lowSample": false
+      },
+      {
+        "slug": "odette",
+        "name": "Odette",
+        "tier": "B",
+        "winRate": 49.98,
+        "banRate": 0.25,
+        "pickRate": 0.53,
+        "score": 50.04,
+        "lowSample": false
+      },
+      {
+        "slug": "aamon",
+        "name": "Aamon",
+        "tier": "B",
+        "winRate": 48.86,
+        "banRate": 3.5,
+        "pickRate": 0.96,
+        "score": 49.74,
+        "lowSample": false
+      },
+      {
+        "slug": "clint",
+        "name": "Clint",
+        "tier": "B",
+        "winRate": 49.77,
+        "banRate": 0.65,
+        "pickRate": 0.74,
+        "score": 49.93,
+        "lowSample": false
+      },
+      {
+        "slug": "julian",
+        "name": "Julian",
+        "tier": "B",
+        "winRate": 49.72,
+        "banRate": 0.79,
+        "pickRate": 0.67,
+        "score": 49.92,
+        "lowSample": false
+      },
+      {
+        "slug": "selena",
+        "name": "Selena",
+        "tier": "B",
+        "winRate": 48.72,
+        "banRate": 3.69,
+        "pickRate": 1.18,
+        "score": 49.64,
+        "lowSample": false
+      },
+      {
+        "slug": "layla",
+        "name": "Layla",
+        "tier": "B",
+        "winRate": 49.36,
+        "banRate": 1.65,
+        "pickRate": 1.57,
+        "score": 49.77,
+        "lowSample": false
+      },
+      {
+        "slug": "karrie",
+        "name": "Karrie",
+        "tier": "B",
+        "winRate": 49.47,
+        "banRate": 0.84,
+        "pickRate": 0.6,
+        "score": 49.68,
+        "lowSample": false
+      },
+      {
+        "slug": "gusion",
+        "name": "Gusion",
+        "tier": "B",
+        "winRate": 48.8,
+        "banRate": 3.27,
+        "pickRate": 1.28,
+        "score": 49.62,
+        "lowSample": false
+      },
+      {
+        "slug": "helcurt",
+        "name": "Helcurt",
+        "tier": "B",
+        "winRate": 47.98,
+        "banRate": 4.75,
+        "pickRate": 0.64,
+        "score": 49.17,
+        "lowSample": false
+      },
+      {
+        "slug": "ruby",
+        "name": "Ruby",
+        "tier": "B",
+        "winRate": 49.23,
+        "banRate": 0.35,
+        "pickRate": 0.31,
+        "score": 49.32,
+        "lowSample": false
+      },
+      {
+        "slug": "alucard",
+        "name": "Alucard",
+        "tier": "B",
+        "winRate": 49.35,
+        "banRate": 0.27,
+        "pickRate": 0.43,
+        "score": 49.42,
+        "lowSample": false
+      },
+      {
+        "slug": "vexana",
+        "name": "Vexana",
+        "tier": "B",
+        "winRate": 49.23,
+        "banRate": 1.13,
+        "pickRate": 1.43,
+        "score": 49.51,
+        "lowSample": false
+      },
+      {
+        "slug": "harley",
+        "name": "Harley",
+        "tier": "B",
+        "winRate": 48.38,
+        "banRate": 2.85,
+        "pickRate": 0.83,
+        "score": 49.09,
+        "lowSample": false
+      },
+      {
+        "slug": "yi-sun-shin",
+        "name": "Yi Sun-shin",
+        "tier": "B",
+        "winRate": 48.74,
+        "banRate": 1.7,
+        "pickRate": 0.91,
+        "score": 49.17,
+        "lowSample": false
+      },
+      {
+        "slug": "thamuz",
+        "name": "Thamuz",
+        "tier": "B",
+        "winRate": 48.61,
+        "banRate": 1.64,
+        "pickRate": 0.84,
+        "score": 49.02,
+        "lowSample": false
+      },
+      {
+        "slug": "cici",
+        "name": "Cici",
+        "tier": "B",
+        "winRate": 48.62,
+        "banRate": 1.23,
+        "pickRate": 0.6,
+        "score": 48.93,
+        "lowSample": false
+      },
+      {
+        "slug": "yu-zhong",
+        "name": "Yu Zhong",
+        "tier": "B",
+        "winRate": 48.83,
+        "banRate": 0.72,
+        "pickRate": 0.66,
+        "score": 49.01,
+        "lowSample": false
+      },
+      {
+        "slug": "lylia",
+        "name": "Lylia",
+        "tier": "B",
+        "winRate": 48.63,
+        "banRate": 0.37,
+        "pickRate": 0.44,
+        "score": 48.72,
+        "lowSample": false
+      },
+      {
+        "slug": "jawhead",
+        "name": "Jawhead",
+        "tier": "B",
+        "winRate": 48.38,
+        "banRate": 0.36,
+        "pickRate": 0.39,
+        "score": 48.47,
+        "lowSample": false
+      },
+      {
+        "slug": "alpha",
+        "name": "Alpha",
+        "tier": "B",
+        "winRate": 48.73,
+        "banRate": 0.7,
+        "pickRate": 1.26,
+        "score": 48.9,
+        "lowSample": false
+      },
+      {
+        "slug": "hayabusa",
+        "name": "Hayabusa",
+        "tier": "B",
+        "winRate": 48.12,
+        "banRate": 1.45,
+        "pickRate": 0.74,
+        "score": 48.48,
+        "lowSample": false
+      },
+      {
+        "slug": "claude",
+        "name": "Claude",
+        "tier": "B",
+        "winRate": 48.5,
+        "banRate": 0.22,
+        "pickRate": 0.74,
+        "score": 48.56,
+        "lowSample": false
+      },
+      {
+        "slug": "chang-e",
+        "name": "Chang'e",
+        "tier": "B",
+        "winRate": 48.3,
+        "banRate": 0.29,
+        "pickRate": 0.57,
+        "score": 48.37,
+        "lowSample": false
+      },
+      {
+        "slug": "aurora",
+        "name": "Aurora",
+        "tier": "B",
+        "winRate": 48.33,
+        "banRate": 0.4,
+        "pickRate": 0.67,
+        "score": 48.43,
+        "lowSample": false
+      },
+      {
+        "slug": "leomord",
+        "name": "Leomord",
+        "tier": "B",
+        "winRate": 50.08,
+        "banRate": 0.6,
+        "pickRate": 0.24,
+        "score": 50.23,
+        "lowSample": true
+      },
+      {
+        "slug": "faramis",
+        "name": "Faramis",
+        "tier": "B",
+        "winRate": 50.22,
+        "banRate": 0.34,
+        "pickRate": 0.09,
+        "score": 50.31,
+        "lowSample": true
+      },
+      {
+        "slug": "uranus",
+        "name": "Uranus",
+        "tier": "B",
+        "winRate": 49.79,
+        "banRate": 0.29,
+        "pickRate": 0.28,
+        "score": 49.86,
+        "lowSample": true
+      },
+      {
+        "slug": "zhuxin",
+        "name": "Zhuxin",
+        "tier": "B",
+        "winRate": 49.48,
+        "banRate": 0.37,
+        "pickRate": 0.18,
+        "score": 49.57,
+        "lowSample": true
+      },
+      {
+        "slug": "joy",
+        "name": "Joy",
+        "tier": "B",
+        "winRate": 48.77,
+        "banRate": 0.18,
+        "pickRate": 0.14,
+        "score": 48.82,
+        "lowSample": true
+      },
+      {
+        "slug": "phoveus",
+        "name": "Phoveus",
+        "tier": "B",
+        "winRate": 48.32,
+        "banRate": 1.05,
+        "pickRate": 0.27,
+        "score": 48.58,
+        "lowSample": true
+      },
+      {
+        "slug": "hylos",
+        "name": "Hylos",
+        "tier": "B",
+        "winRate": 48.38,
+        "banRate": 0.22,
+        "pickRate": 0.27,
+        "score": 48.44,
+        "lowSample": true
+      },
+      {
+        "slug": "roger",
+        "name": "Roger",
+        "tier": "B",
+        "winRate": 48.3,
+        "banRate": 0.09,
+        "pickRate": 0.25,
+        "score": 48.32,
+        "lowSample": true
+      },
+      {
+        "slug": "lapu-lapu",
+        "name": "Lapu-Lapu",
+        "tier": "C",
+        "winRate": 47.71,
+        "banRate": 0.26,
+        "pickRate": 0.34,
+        "score": 47.78,
+        "lowSample": false
+      },
+      {
+        "slug": "arlott",
+        "name": "Arlott",
+        "tier": "C",
+        "winRate": 47.63,
+        "banRate": 0.94,
+        "pickRate": 0.54,
+        "score": 47.87,
+        "lowSample": false
+      },
+      {
+        "slug": "grock",
+        "name": "Grock",
+        "tier": "C",
+        "winRate": 47.03,
+        "banRate": 0.76,
+        "pickRate": 0.35,
+        "score": 47.22,
+        "lowSample": false
+      },
+      {
+        "slug": "kimmy",
+        "name": "Kimmy",
+        "tier": "C",
+        "winRate": 47.79,
+        "banRate": 0.61,
+        "pickRate": 0.74,
+        "score": 47.94,
+        "lowSample": false
+      },
+      {
+        "slug": "pharsa",
+        "name": "Pharsa",
+        "tier": "C",
+        "winRate": 47.06,
+        "banRate": 0.18,
+        "pickRate": 0.3,
+        "score": 47.11,
+        "lowSample": false
+      },
+      {
+        "slug": "esmeralda",
+        "name": "Esmeralda",
+        "tier": "C",
+        "winRate": 47.29,
+        "banRate": 2.13,
+        "pickRate": 0.83,
+        "score": 47.82,
+        "lowSample": false
+      },
+      {
+        "slug": "nana",
+        "name": "Nana",
+        "tier": "C",
+        "winRate": 47.04,
+        "banRate": 3.46,
+        "pickRate": 1.54,
+        "score": 47.91,
+        "lowSample": false
+      },
+      {
+        "slug": "tigreal",
+        "name": "Tigreal",
+        "tier": "C",
+        "winRate": 45.61,
+        "banRate": 8.3,
+        "pickRate": 2.02,
+        "score": 47.69,
+        "lowSample": false
+      },
+      {
+        "slug": "martis",
+        "name": "Martis",
+        "tier": "C",
+        "winRate": 47.18,
+        "banRate": 0.44,
+        "pickRate": 0.59,
+        "score": 47.29,
+        "lowSample": false
+      },
+      {
+        "slug": "balmond",
+        "name": "Balmond",
+        "tier": "C",
+        "winRate": 46.41,
+        "banRate": 0.37,
+        "pickRate": 0.62,
+        "score": 46.5,
+        "lowSample": false
+      },
+      {
+        "slug": "zilong",
+        "name": "Zilong",
+        "tier": "C",
+        "winRate": 46.21,
+        "banRate": 0.49,
+        "pickRate": 0.7,
+        "score": 46.33,
+        "lowSample": false
+      },
+      {
+        "slug": "gatotkaca",
+        "name": "Gatotkaca",
+        "tier": "C",
+        "winRate": 45.66,
+        "banRate": 0.3,
+        "pickRate": 0.55,
+        "score": 45.74,
+        "lowSample": false
+      },
+      {
+        "slug": "chou",
+        "name": "Chou",
+        "tier": "C",
+        "winRate": 44.78,
+        "banRate": 2.99,
+        "pickRate": 1.08,
+        "score": 45.53,
+        "lowSample": false
+      },
+      {
+        "slug": "granger",
+        "name": "Granger",
+        "tier": "C",
+        "winRate": 42.97,
+        "banRate": 1.83,
+        "pickRate": 1.33,
+        "score": 43.43,
+        "lowSample": false
+      },
+      {
+        "slug": "franco",
+        "name": "Franco",
+        "tier": "C",
+        "winRate": 41.89,
+        "banRate": 2.84,
+        "pickRate": 0.95,
+        "score": 42.6,
+        "lowSample": false
+      },
+      {
+        "slug": "chip",
+        "name": "Chip",
+        "tier": "C",
+        "winRate": 47.89,
+        "banRate": 0.23,
+        "pickRate": 0.04,
+        "score": 47.95,
+        "lowSample": true
+      },
+      {
+        "slug": "baxia",
+        "name": "Baxia",
+        "tier": "C",
+        "winRate": 46.75,
+        "banRate": 0.08,
+        "pickRate": 0.04,
+        "score": 46.77,
+        "lowSample": true
+      },
+      {
+        "slug": "harith",
+        "name": "Harith",
+        "tier": "C",
+        "winRate": 47.77,
+        "banRate": 0.06,
+        "pickRate": 0.15,
+        "score": 47.79,
+        "lowSample": true
+      },
+      {
+        "slug": "wanwan",
+        "name": "Wanwan",
+        "tier": "C",
+        "winRate": 47.33,
+        "banRate": 0.13,
+        "pickRate": 0.14,
+        "score": 47.36,
+        "lowSample": true
+      },
+      {
+        "slug": "luo-yi",
+        "name": "Luo Yi",
+        "tier": "C",
+        "winRate": 46.87,
+        "banRate": 0.07,
+        "pickRate": 0.15,
+        "score": 46.89,
+        "lowSample": true
+      },
+      {
+        "slug": "mathilda",
+        "name": "Mathilda",
+        "tier": "C",
+        "winRate": 44.59,
+        "banRate": 0.18,
+        "pickRate": 0.13,
+        "score": 44.64,
+        "lowSample": true
+      },
+      {
+        "slug": "valentina",
+        "name": "Valentina",
+        "tier": "C",
+        "winRate": 43.98,
+        "banRate": 0.09,
+        "pickRate": 0.12,
+        "score": 44,
+        "lowSample": true
+      },
+      {
+        "slug": "fanny",
+        "name": "Fanny",
+        "tier": "C",
+        "winRate": 43,
+        "banRate": 2.04,
+        "pickRate": 0.67,
+        "score": 43.51,
+        "lowSample": true
+      },
+      {
+        "slug": "lancelot",
+        "name": "Lancelot",
+        "tier": "C",
+        "winRate": 42.72,
+        "banRate": 0.45,
+        "pickRate": 0.48,
+        "score": 42.83,
+        "lowSample": true
+      }
+    ]
+  },
+  "total": 133,
+  "source": {
+    "name": "Mobile Legends Wiki",
+    "url": "https://mobilelegends.fandom.com",
+    "license": "CC BY-SA"
+  }
+}
